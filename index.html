@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeDirectory Sync Support</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav>
+    <a href="index.html" aria-current="page">Support</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </nav>
+  <header>
+    <h1>HomeDirectory Sync Support</h1>
+    <p class="updated">Help for HomeDirectory Sync on the Mac.</p>
+  </header>
+  <div class="card">
+    <h2>Getting started</h2>
+    <ol>
+      <li>Install HomeDirectory Sync on each Mac. Each one must be signed in to the same iCloud account.</li>
+      <li>Open the app. In Setup, click “Allow Access to Folders…” and allow the folders you want that Mac to share.</li>
+      <li>Your Macs appear in the sidebar within a minute or so. A green dot means a Mac is connected.</li>
+    </ol>
+
+    <h2>A Mac shows as Offline</h2>
+    <ul>
+      <li>The app must be running on that Mac, and the Mac must be awake. Turn on “Open at login” in Setup to keep it running.</li>
+      <li>Both Macs must be on the same network, or both must have the Tailscale connection turned on in Setup.</li>
+      <li>Check that both Macs are signed in to the same iCloud account with iCloud turned on.</li>
+    </ul>
+
+    <h2>Connecting away from home</h2>
+    <p>In Setup, turn on “Connect my Macs from anywhere with Tailscale” and click “Sign In to Tailscale…”. Do this on each Mac with the same Tailscale account.</p>
+
+    <h2>Will syncing delete anything?</h2>
+    <p>No. Sync only adds files that are missing. It never deletes, and it only replaces a file if you turn on “Replace this Mac’s older copy”, in which case the old copy is moved to the Trash.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:themacosappbuilder@gmail.com">themacosappbuilder@gmail.com</a></p>
+  </div>
+  <footer>© 2026 Chris Campbell</footer>
+</main>
+</body>
+</html>
